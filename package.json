@@ -1,0 +1,11 @@
+{
+  "name": "ioc-kit",
+  "version": "1.0.0",
+  "description": "Extract, normalize and defang indicators of compromise from unstructured text.",
+  "type": "module",
+  "bin": { "ioc-kit": "bin/ioc-kit.js" },
+  "engines": { "node": ">=20.0.0" },
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["ioc", "dfir", "threat-intelligence", "triage", "cli"],
+  "license": "MIT"
+}
